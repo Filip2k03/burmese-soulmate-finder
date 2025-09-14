@@ -1,0 +1,5 @@
+{
+  "name": "Burmese Soulmate Finder",
+  "description": "An application to calculate soulmate compatibility based on Burmese astrology, generate romantic poems, and create couple avatars using the Gemini API.",
+  "requestFramePermissions": []
+}
